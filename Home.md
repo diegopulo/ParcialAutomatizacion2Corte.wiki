@@ -16,5 +16,10 @@ Finalmente, se procedió con el montaje físico de la lógica establecida en Lad
 
 Posteriormente se inicia con la estructura de las bandas transportadoras, la cual requiere ser rígida para el flujo de los elementos que simularan las mandarinas, esta se realiza de una manera artesanal para mayor personalización especificada a lo requerido para el proceso. Luego se establecen pruebas con el Arduino para corroborar la lógica planteada y corroborar su correcto funcionamiento solamente con elementos leds, se procede a la calibración de los sensores ya que estos se encontraban en un alto rango de sensibilidad por lo que siempre detectaba una señal, luego se procede con el montaje y ensamblaje de las partes ya testeadas para su final prueba. 
 
+![tabla2 1](https://user-images.githubusercontent.com/78769204/231510916-6d08a856-76f3-4036-8dfb-327ad1a43ab1.PNG)
+
+![tabla3 1](https://user-images.githubusercontent.com/78769204/231511115-6207489a-0986-4077-bcbc-a6edcf9bf6e4.PNG)
+
+
 
  
